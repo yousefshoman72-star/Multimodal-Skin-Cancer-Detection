@@ -1,0 +1,22 @@
+{
+  "regions": [
+    "ABDOMEN",
+    "ARM",
+    "BACK",
+    "CHEST",
+    "EAR",
+    "FACE",
+    "FOOT",
+    "FOREARM",
+    "HAND",
+    "LIP",
+    "NECK",
+    "NOSE",
+    "SCALP",
+    "THIGH"
+  ],
+  "genders": [
+    "FEMALE",
+    "MALE"
+  ]
+}
