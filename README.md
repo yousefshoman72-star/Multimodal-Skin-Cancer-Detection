@@ -38,8 +38,7 @@ Multimodal-Skin-Cancer-Detection/
 ├── ui_options.json                         # Anatomical region & gender dropdown options
 ├── requirements.txt                        # Python dependencies
 ├── notebooks/
-│   ├── pad_ufes_20_v3_kfold_train.ipynb    # Final 5-fold training notebook (Colab T4 GPU)
-│   └── pad_ufes_20_colab_train.ipynb       # v2 single-split training notebook
+│   └── pad_ufes_20_v3_kfold_train.ipynb    # Final 5-fold training notebook (Colab T4 GPU)
 ├── results/
 │   ├── evaluation_report.json              # Full hold-out metrics & per-class reports
 │   ├── 2_1_eda_overview.png                # Class & age distribution EDA
