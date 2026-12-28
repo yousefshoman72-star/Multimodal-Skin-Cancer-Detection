@@ -1,0 +1,18 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.keras_cache/
+
+# Large trained model weights & archives (sync via Colab ZIP)
+models/
+*.keras
+*.h5
+*.joblib
+*.zip
+*.npz
+
+# Dataset files (downloaded automatically in Colab notebook)
+data/
+pad_ufes_20_*_workspace/
