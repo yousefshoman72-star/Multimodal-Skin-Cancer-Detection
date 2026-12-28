@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "n_folds": 5,
+  "img_size": [
+    260,
+    260
+  ],
+  "classes": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "ensemble_method": "blend",
+  "alpha_model1": 1.0
+}
